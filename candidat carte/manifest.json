@@ -1,0 +1,72 @@
+[
+  {
+    "fichier": "wad_087f1f.bin",
+    "taille": 130048,
+    "offset_rom": 12358656,
+    "sha256": "336c3996be1e0f2d2345f47c48f628ec8807951a781da331743a57ead9a39e25",
+    "statut": "candidat non identifi\u00e9"
+  },
+  {
+    "fichier": "wad_13095f.bin",
+    "taille": 5794005,
+    "offset_rom": 70945280,
+    "sha256": "384b4c8722bd3216f3f3a785456d048591ad51cd072d12de770b3ef38ed576ef",
+    "statut": "candidat non identifi\u00e9"
+  },
+  {
+    "fichier": "wad_22a86f.bin",
+    "taille": 28036,
+    "offset_rom": 5953024,
+    "sha256": "4aef57a17a2bf1041e3729bda7e0c9ab8e82860dfca62ee0440c77b2ccbb7c2f",
+    "statut": "candidat non identifi\u00e9"
+  },
+  {
+    "fichier": "wad_4bbb6b.bin",
+    "taille": 89212,
+    "offset_rom": 14047232,
+    "sha256": "244bf2310b7176de1e935ef8a62f086c35f07fcc0d65bde76f693714f5b1e0e0",
+    "statut": "candidat non identifi\u00e9"
+  },
+  {
+    "fichier": "wad_5011d6.bin",
+    "taille": 5403648,
+    "offset_rom": 14181376,
+    "sha256": "a30d73b8d0d5d634bf75635c38eddb637fe2cdac2f73d1010491f043c232e447",
+    "statut": "candidat non identifi\u00e9"
+  },
+  {
+    "fichier": "wad_8e3053.bin",
+    "taille": 3335640,
+    "offset_rom": 67609600,
+    "sha256": "5211d34661d5648c6c9e6c0b5ba549810af0266032e6fd09d55e370921b9a003",
+    "statut": "candidat non identifi\u00e9"
+  },
+  {
+    "fichier": "wad_afbbef.bin",
+    "taille": 483840,
+    "offset_rom": 13085696,
+    "sha256": "482f4d238d8301b80720a4fbb1d1a21dfc278c4cecb61fbd438a53386622a437",
+    "statut": "candidat non identifi\u00e9"
+  },
+  {
+    "fichier": "wad_bdc889.bin",
+    "taille": 98308,
+    "offset_rom": 13948416,
+    "sha256": "bae704735b9e21f0687d5cd3511566cf7a06112167c0a3cafeff07c910885c3f",
+    "statut": "candidat non identifi\u00e9"
+  },
+  {
+    "fichier": "gtads-map.bin",
+    "taille": 2303117,
+    "offset_rom": 124403200,
+    "sha256": "647f68f9b7e0d0c559a0de729b02a9cfcce2b9495688372735ac636e63700d04",
+    "statut": "contenu non encore identifi\u00e9"
+  },
+  {
+    "fichier": "game-pak-entete-256K.bin",
+    "taille": 262144,
+    "offset_rom": 85745664,
+    "sha256": "5e7aa65035ea4b89883ee3304652399ebb2ec14455efacfefded697122108be9",
+    "statut": "en-t\u00eate partiel"
+  }
+]
