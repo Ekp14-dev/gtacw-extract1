@@ -1,0 +1,9 @@
+{
+  "code_jeu": "YGXP",
+  "arm9_offset_rom": 16384,
+  "arm9_adresse_entree": 33556480,
+  "arm9_adresse_ram": 33554432,
+  "arm9_taille": 1544856,
+  "sha256": "b45dcf216dfbbc3d0dcd7ad16787442a93d29db70f663fab5ecedc92975f1a5d",
+  "note": "ARM9 brut tel que stock\u00e9 : peut \u00eatre compress\u00e9, aucune d\u00e9compression effectu\u00e9e."
+}
