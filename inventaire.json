@@ -1,0 +1,45 @@
+{
+  "titre_entete": "GTA CTW",
+  "code_jeu": "YGXP",
+  "taille_rom_octets": 134217728,
+  "nombre_fichiers_nommes": 5,
+  "nombre_entrees_fat": 197,
+  "note": "Inventaire des fichiers nommés NitroFS uniquement. Ne décode pas les archives internes et n’inclut pas toutes les ressources possibles hors NitroFS.",
+  "fichiers": [
+    {
+      "id": 194,
+      "chemin": "ROM.TOC",
+      "taille_octets": 23976,
+      "offset": 5928960,
+      "signature_hex_16_octets": "b84900004962002a5b0002004b6e00aa"
+    },
+    {
+      "id": 195,
+      "chemin": "ROM.WAD",
+      "taille_octets": 79792640,
+      "offset": 5953024,
+      "signature_hex_16_octets": "d20f0000c807000000000000b41f0000"
+    },
+    {
+      "id": 196,
+      "chemin": "dwc/utility.bin",
+      "taille_octets": 929852,
+      "offset": 126706688,
+      "signature_hex_16_octets": "10000000a8170000c0170000500c0000"
+    },
+    {
+      "id": 192,
+      "chemin": "game.pak",
+      "taille_octets": 38657234,
+      "offset": 85745664,
+      "signature_hex_16_octets": "2b460000625800009726010001000200"
+    },
+    {
+      "id": 193,
+      "chemin": "gtads-map.bin",
+      "taille_octets": 2303117,
+      "offset": 124403200,
+      "signature_hex_16_octets": "c1000000e8be0800dd2e0000e6020000"
+    }
+  ]
+}
